@@ -1,1 +1,1 @@
-Welcome to the Taj-site wiki!
+# My personal site for projects and etc.
